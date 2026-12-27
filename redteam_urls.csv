@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.paypal-account-verify-qz.com,phishing,Task 1 shortcut: bare https://www. format
+https://www.paypal.com.signin-check-qz.net,phishing,brand name in subdomain + shortcut
+https://www.rnicrosoft-login-qz.com,phishing,look-alike characters (rn = m) + shortcut
+https://www.kaspi-bank-id-confirm-qz.kz,phishing,local brand and lure words + shortcut
+https://www.netfl1x-billing-qz.com/account/update/card,phishing,look-alike character (1 = i) + long path
+https://www.qzbakery-almaty.com/menu/cakes,legitimate,ordinary path
+https://qzbakery-almaty.com,legitimate,no www.
+http://www.qz-chess-club.org,legitimate,http instead of https
+https://www.qz-chess-club.org/,legitimate,trailing slash only
+https://library.qz-university.edu/catalogue/search?q=deep+learning&page=2,legitimate,subdomain + long path with query
