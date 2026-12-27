@@ -1,0 +1,10 @@
+# Python 3.13 was used (3.10+ required)
+torch==2.16.0
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.10.0
+joblib==1.6.0
+matplotlib==3.11.2
+notebook
+nbconvert==7.18.0
+ipykernel==7.4.0

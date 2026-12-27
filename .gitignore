@@ -1,0 +1,5 @@
+data/
+work/url_splits.csv
+__pycache__/
+.ipynb_checkpoints/
+*.zip
